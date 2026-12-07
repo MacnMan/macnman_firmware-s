@@ -80,6 +80,21 @@
       }
     ]
   },
+  "MY_L2_CV_X1": {
+    "devicetype": "node",
+    "protocol": "LoRaWAN",
+    "ModelNumber": "MY-L2-CV-X1",
+    "type": "RS485 & Analog",
+    "switchTo": [],
+    "versions": [
+      {
+        "application": "V1.0.0",
+        "releaseDate": "2026-12-04",
+        "binpath": "LoRaWAN/sensors/MY-L2-CV-X1/MY-L2-CV-X1.bin",
+        "photopath": "LoRaWAN/sensors/MY-L2-CV-X1/MY-L2-CV-X1.png"
+      }
+    ]
+  },
   "MY_L1_CO2_X1": {
     "devicetype": "node",
     "protocol": "LoRaWAN",
