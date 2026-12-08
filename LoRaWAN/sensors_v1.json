@@ -8,7 +8,7 @@
     "versions": [
       {
         "application": "V1.0.0",
-        "releaseDate": "2026-11-04",
+        "releaseDate": "2026-12-08",
         "binpath": "LoRaWAN/sensors/MY-L1-TH-X1/MY-L1-TH-X1.bin",
         "photopath": "LoRaWAN/sensors/MY-L1-TH-X1/MY-L1-TH-X1.png"
       }
@@ -23,7 +23,7 @@
     "versions": [
       {
         "application": "V1.0.0",
-        "releaseDate": "2026-11-04",
+        "releaseDate": "2026-12-08",
         "binpath": "LoRaWAN/sensors/MY-L1-NS-X1/MY-L1-NS-X1.bin",
         "photopath": "LoRaWAN/sensors/MY-L1-NS-X1/MY-L1-NS-X1.png"
       }
@@ -74,7 +74,7 @@
     "versions": [
       {
         "application": "V1.0.0",
-        "releaseDate": "2026-11-04",
+        "releaseDate": "2026-12-08",
         "binpath": "LoRaWAN/sensors/MY-L1-CV-X1/MY-L1-CV-X1.bin",
         "photopath": "LoRaWAN/sensors/MY-L1-CV-X1/MY-L1-CV-X1.png"
       }
@@ -89,7 +89,7 @@
     "versions": [
       {
         "application": "V1.0.0",
-        "releaseDate": "2026-12-04",
+        "releaseDate": "2026-12-08",
         "binpath": "LoRaWAN/sensors/MY-L2-CV-X1/MY-L2-CV-X1.bin",
         "photopath": "LoRaWAN/sensors/MY-L2-CV-X1/MY-L2-CV-X1.png"
       }
@@ -134,7 +134,7 @@
     "versions": [
       {
         "application": "V1.0.0",
-        "releaseDate": "2026-11-04",
+        "releaseDate": "2026-12-08",
         "binpath": "LoRaWAN/sensors/MY-L1-OD-X1/MY-L1-OD-X1.bin",
         "photopath": "LoRaWAN/sensors/MY-L1-OD-X1/MY-L1-OD-X1.png"
       }
@@ -149,7 +149,7 @@
     "versions": [
       {
         "application": "V1.0.0",
-        "releaseDate": "2026-11-04",
+        "releaseDate": "2026-12-08",
         "binpath": "LoRaWAN/sensors/MY-L1-LPS28-X1/MY-L1-LPS28-X1.bin",
         "photopath": "LoRaWAN/sensors/MY-L1-LPS28-X1/MY-L1-LPS28-X1.png"
       }
@@ -329,7 +329,7 @@
     "versions": [
       {
         "application": "V1.0.0",
-        "releaseDate": "2026-10-28",
+        "releaseDate": "2026-12-08",
         "binpath": "LoRaWAN/sensors/MY-L3-CV-X1/MY-L3-CV-X1.bin",
         "photopath": "LoRaWAN/sensors/MY-L3-CV-X1/MY-L3-CV-X1.png"
       }
@@ -359,7 +359,7 @@
     "versions": [
       {
         "application": "V1.0.0",
-        "releaseDate": "2026-11-23",
+        "releaseDate": "2026-12-08",
         "binpath": "LoRaWAN/controllers/MS-L5-CT-X1/MS-L5-CT-X1.bin",
         "photopath": "LoRaWAN/controllers/MS-L5-CT-X1/MS-L5-CT-X1.png"
       }
