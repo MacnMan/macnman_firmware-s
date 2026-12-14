@@ -97,6 +97,7 @@
         "application": "V1.0.1",
         "releaseDate": "2026-12-14",
         "note": "13 sec rain gauge",
+        "type": "Rain Gauge & Weather Station",
         "binpath": "LoRaWAN/sensors/MY-L2-CV-X1/MY-L2-CV-X1-V1.0.1.bin",
         "photopath": "LoRaWAN/sensors/MY-L2-CV-X1/MY-L2-CV-X1-V1.0.1.png"
       }
