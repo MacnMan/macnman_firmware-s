@@ -369,7 +369,7 @@
         "application": "V1.0.0",
         "releaseDate": "2026-12-08",
         "binpath": "LoRaWAN/controllers/MS-L5-CT-X1/MS-L5-CT-X1.bin",
-        "photopath": "LoRaWAN/controllers/MS-L5-CT-X1/MS-L5-CT-X1.png"
+        
       }
     ]
   },
