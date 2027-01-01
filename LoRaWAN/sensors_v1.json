@@ -178,6 +178,22 @@
       }
     ]
   },
+  "MY_M1_DRS_X1_Reset_Testing": {
+    "devicetype": "node",
+    "protocol": "LoRa",
+    "ModelNumber": "MY-M1-DRS-X1 Reset Testing",
+    "type": "Digital",
+    "switchTo": [],
+    "versions": [
+      {
+        "application": "V1.0.0",
+        "releaseDate": "2027-01-01",
+        "note": "Reset testing",
+        "binpath": "LoRa/MY-M1-DRS-X1 Reset Testing/MY-M1-DRS-X1 Reset Testing.bin",
+        "photopath": "LoRa/MY-M1-DRS-X1 Reset Testing/MY-M1-DRS-X1 Reset Testing.png"
+      }
+    ]
+  },
   "MY_M1_TH_X1": {
     "devicetype": "node",
     "protocol": "LoRa",
@@ -190,6 +206,22 @@
         "releaseDate": "2026-10-28",
         "binpath": "LoRa/MY-M1-TH-X1/MY-M1-TH-X1.bin",
         "photopath": "LoRa/MY-M1-TH-X1/MY-M1-TH-X1.png"
+      }
+    ]
+  },
+  "MY_M1_TH_X1_Reset_Testing": {
+    "devicetype": "node",
+    "protocol": "LoRa",
+    "ModelNumber": "MY-M1-TH-X1 Reset Testing",
+    "type": "I2C",
+    "switchTo": [],
+    "versions": [
+      {
+        "application": "V1.0.0",
+        "releaseDate": "2027-01-01",
+        "note": "Reset testing",
+        "binpath": "LoRa/MY-M1-TH-X1 Reset Testing/MY-M1-TH-X1 Reset Testing.bin",
+        "photopath": "LoRa/MY-M1-TH-X1 Reset Testing/MY-M1-TH-X1 Reset Testing.png"
       }
     ]
   },
